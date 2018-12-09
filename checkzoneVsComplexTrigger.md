@@ -1,3 +1,4 @@
 # CheckZone et ComplexTrigger
 
-En multi, checkZone ne fonctionne **pas**. Du coup, il faut utiliser ComplexTrigger.
+Jusqu'à récemment, seul le "ComplexTrigger" fonctionnait en multi. Après essai, il semble que "CheckZone" fonctionne maintenant en dog et en coop.
+
